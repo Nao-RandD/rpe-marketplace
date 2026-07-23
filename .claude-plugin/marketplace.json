@@ -1,0 +1,17 @@
+{
+  "name": "kan-skills",
+  "owner": {
+    "name": "Naoyuki Kan",
+    "email": "naoyuki.kan@yappli.co.jp"
+  },
+  "plugins": [
+    {
+      "name": "reverse-prompt-engineering",
+      "source": "./plugins/reverse-prompt-engineering",
+      "description": "LLMの出力からプロンプトを逆算するスキル。再現プロンプト候補・根拠解説・分離コンテキストでの実行検証（rpe-verify）をセットで提供する。",
+      "version": "1.3.0",
+      "author": { "name": "Naoyuki Kan" },
+      "keywords": ["prompt-engineering", "reverse-engineering", "education"]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "reverse-prompt-engineering",
+  "version": "1.3.0",
+  "description": "LLMの出力からプロンプトを逆算するスキル一式（本体 + 検証用フォークスキル rpe-verify）",
+  "author": { "name": "Naoyuki Kan" }
+}
